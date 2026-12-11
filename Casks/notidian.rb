@@ -1,6 +1,6 @@
 cask "notidian" do
-  version "1.2.0"
-  sha256 "c76e3cfe4d63133c6a08d25fdab3ce82a042880abf6e66963be5182c31f98ae6"
+  version "1.3.0"
+  sha256 "f8ad25160aacd01aad6a148e55728a68aa72a236066f537baa9816347fa3c22d"
 
   url "https://downloads.notidian.com/releases/v#{version}/Notidian-#{version}-macos-arm64.dmg"
   name "Notidian"
